@@ -4,7 +4,7 @@ A desktop implementation of the classic **Stone Paper Scissors** game built usin
 
 ## 📷 Screenshot
 
-![Game Screenshot](images/paper.png)
+![Game Screenshot](images/paper.jpeg)
 
 ## 📖 About the Project
 
